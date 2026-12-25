@@ -12,7 +12,7 @@ export type Project = {
   architecture?: string[]
   href?: string
   org: "amazingfly" | "OperationAzura"
-  media: "music-carousel" | "storybook" | "little-queen" | "hellfire" | "none"
+  media: "music-carousel" | "storybook" | "little-queen" | "hellfire" | "gourdon" | "none"
   extraLinks?: ProjectLink[]
 }
 
@@ -39,7 +39,17 @@ export const FEATURED: Project[] = [
     media: "hellfire",
   },
   {
-    index: "03",
+  {
+    index: "03 — Shipped, Real Users",
+    title: "Gourdon & Santa — Talking AI Props",
+    description: "A conversational prop that listens, thinks with a local LLM, and talks back out loud in character — Gourdon the Halloween pumpkin, and a Santa Claus mode for Christmas. Used with real audiences at a birthday party and Halloween.",
+    highlights: ["Halloween pipeline: Piper TTS run through a voice-changer effects chain for the monster voice.", "Santa pipeline: a better voice model with no effects needed — same brain, two voices.", "Runs locally; speech in, character reply out, in real time."],
+    tags: ["Local LLM", "Piper TTS", "Voice Effects", "Speech", "Embedded / Prop"],
+    architecture: ["Microphone", "Speech In", "Local LLM", "Voice Pipeline", "Speaker"],
+    org: "amazingfly",
+    media: "gourdon",
+  },
+    index: "04",
     title: "Generative Media Pipeline",
     description:
       "A resumable coordinator that runs Stable Audio 3, image generation, LTX music videos, and publishing as checked-off stages — with hashed outputs, environment provenance, and quality-ranked shorts.",
@@ -60,7 +70,7 @@ export const FEATURED: Project[] = [
     ],
   },
   {
-    index: "04",
+    index: "05",
     title: "Storybook Pipeline",
     description:
       "Turns structured stories into illustrated, reviewed, narrated videos — compilation, scene contracts, Qwen/Gemma review, Piper narration, and final assembly on top of the shared image backends.",
@@ -76,7 +86,7 @@ export const FEATURED: Project[] = [
     media: "storybook",
   },
   {
-    index: "05",
+    index: "06",
     title: "clScan",
     description:
       "A local job-search workbench that collects Craigslist listings, triages them with rules plus a local LLM, and turns the result into a shortlist you can read, listen to, and sort yourself.",
@@ -92,7 +102,7 @@ export const FEATURED: Project[] = [
     media: "none",
   },
   {
-    index: "06",
+    index: "07",
     title: "Darklands Accessibility",
     description:
       "An open-source toolkit for the 1992 DOS RPG Darklands: native emulator access, OCR-driven speech, and assisted world-map and quest navigation — without shipping the proprietary game.",

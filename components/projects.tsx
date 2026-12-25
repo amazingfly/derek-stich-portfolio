@@ -104,6 +104,7 @@ function ProjectCard({ project }: { project: Project }) {
       <div className="mt-6 flex flex-col gap-5">
         {project.media === "little-queen" ? <LittleQueenEmbed /> : null}
         {project.media === "hellfire" ? (<div className="overflow-hidden rounded-lg border border-border bg-background/80">{/* eslint-disable-next-line @next/next/no-img-element */}<img src="/derek-stich-portfolio/rainbow-hellfire.svg" alt="Diagram: 32 headless game workers feed a 30.4M-parameter policy/value network, trained with PPO and custom Vulkan code, in a reward loop" className="w-full" loading="lazy" /></div>) : null}
+        {project.media === "gourdon" ? (<div className="overflow-hidden rounded-lg border border-border bg-background/80">{/* eslint-disable-next-line @next/next/no-img-element */}<img src="/derek-stich-portfolio/gourdon.svg" alt="Gourdon the jack-o-lantern and Santa Claus, each with a speech bubble, sharing a pipeline: you speak, a local LLM thinks, then Piper voice with effects for Halloween or a clean better voice model for Santa, talking back out loud" className="w-full" loading="lazy" /></div>) : null}
         {project.media === "music-carousel" ? <VideoCarousel /> : null}
         {project.media === "storybook" ? (
           <div className="rounded-xl border border-border bg-background/80 p-3 sm:p-4">

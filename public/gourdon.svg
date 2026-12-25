@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#0b0f14"/>
+<text x="60" y="75" font-family="monospace" font-size="34" fill="#fff">GOURDON &amp; SANTA</text>
+<text x="60" y="112" font-family="monospace" font-size="19" fill="#94a3b8">a prop that listens, thinks, and talks back out loud</text>
+<!-- speech bubbles -->
+<g font-family="sans-serif" font-size="21" fill="#0b0f14">
+<rect x="90" y="150" width="330" height="62" rx="18" fill="#fef3c7"/><path d="M210 212 L235 245 L265 212Z" fill="#fef3c7"/>
+<text x="115" y="189">“Who dares knock…?” 🎃</text>
+<rect x="760" y="150" width="350" height="62" rx="18" fill="#fee2e2"/><path d="M920 212 L945 245 L975 212Z" fill="#fee2e2"/>
+<text x="788" y="189">“Ho ho ho! And you are…?”</text></g>
+<!-- pumpkin -->
+<g transform="translate(255,360)"><ellipse rx="120" ry="105" fill="#ea580c"/><ellipse rx="75" ry="105" fill="#f97316"/><ellipse rx="35" ry="105" fill="#fb923c"/>
+<rect x="-12" y="-135" width="24" height="42" rx="6" fill="#166534"/>
+<path d="M-70 -35 L-35 -35 L-52 -5Z M35 -35 L70 -35 L52 -5Z" fill="#451a03"/>
+<path d="M-75 35 Q0 95 75 35 L55 60 L35 40 L15 65 L-5 42 L-25 65 L-45 40Z" fill="#451a03"/>
+<text y="150" text-anchor="middle" font-family="monospace" font-size="19" fill="#fdba74">HALLOWEEN</text></g>
+<!-- santa -->
+<g transform="translate(935,360)"><circle r="95" fill="#fcd7b0"/>
+<path d="M-95 20 Q0 190 95 20 Q60 95 0 80 Q-60 95 -95 20Z" fill="#f8fafc"/>
+<path d="M-100 -45 Q0 -190 110 -70 Q130 -20 85 -35 Q0 -95 -85 -30 Q-115 -20 -100 -45Z" fill="#dc2626"/>
+<rect x="-100" y="-58" width="200" height="34" rx="17" fill="#f8fafc"/><circle cx="105" cy="-55" r="24" fill="#f8fafc"/>
+<circle cx="-35" cy="-5" r="8" fill="#1f2937"/><circle cx="35" cy="-5" r="8" fill="#1f2937"/>
+<ellipse cy="28" rx="16" ry="12" fill="#f0a868"/><path d="M-28 58 Q0 78 28 58" stroke="#b45309" stroke-width="6" fill="none" stroke-linecap="round"/>
+<text y="150" text-anchor="middle" font-family="monospace" font-size="19" fill="#fca5a5">CHRISTMAS</text></g>
+<!-- center pipeline -->
+<g font-family="monospace" font-size="17" fill="#e2e8f0" text-anchor="middle">
+<rect x="470" y="255" width="260" height="52" rx="10" fill="#111827" stroke="#38bdf8"/><text x="600" y="288">🎤 you speak</text>
+<rect x="470" y="335" width="260" height="52" rx="10" fill="#111827" stroke="#f59e0b"/><text x="600" y="368">🧠 local LLM thinks</text>
+<rect x="445" y="430" width="145" height="78" rx="10" fill="#111827" stroke="#ea580c"/><text x="517" y="462">Piper voice</text><text x="517" y="488" fill="#94a3b8">+ voice effects</text>
+<rect x="610" y="430" width="145" height="78" rx="10" fill="#111827" stroke="#dc2626"/><text x="682" y="462">better voice</text><text x="682" y="488" fill="#94a3b8">model, clean</text>
+<path d="M600 307 V335 M600 387 V410 M517 410 V430 M682 410 V430" stroke="#38bdf8" stroke-width="4" fill="none"/>
+<path d="M445 470 H390 M755 470 H810" stroke="#22c55e" stroke-width="4"/>
+<text x="600" y="575" fill="#22c55e">🔊 talks back out loud — in character</text>
+<text x="600" y="615" fill="#94a3b8" font-size="15">same brain, two voices · runs locally · used with real audiences</text></g>
+</svg>
