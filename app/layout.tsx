@@ -5,8 +5,8 @@ import './globals.css'
 export const metadata: Metadata = {
   title: 'Derek Stich — Applied AI & Software Engineer',
   description:
-    'Applied AI & Software Engineer specializing in Python microservices, local LLM orchestration, RAG pipelines, and automated backend systems.',
-  generator: 'v0.app',
+    'Applied AI & Software Engineer in Winston-Salem, NC. Playable generative-media game, 30.4M-parameter RL agent, talking AI props, LLM pipelines with evaluation and provenance.',
+  openGraph: { title: 'Derek Stich — Applied AI & Software Engineer', description: 'Playable Little Queen, a 30.4M-parameter RL game agent, talking AI props, and LLM pipelines that prove they behave.', type: 'website' },
   icons: {
     icon: [
       {

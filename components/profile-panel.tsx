@@ -29,9 +29,15 @@ export function ProfilePanel() {
           <h1 className="mt-6 text-balance text-4xl font-semibold tracking-tight sm:text-5xl">Derek Stich</h1>
           <p className="mt-2 font-mono text-base text-primary sm:text-lg">Applied AI & Software Engineer</p>
           <p className="mt-5 text-pretty text-sm leading-relaxed text-muted-foreground">
-            Python microservices, local LLM orchestration, generative media pipelines, and accessible systems on
-            self-hosted Linux GPU infrastructure.
+            I build AI systems that prove they behave — LLM pipelines with structured outputs, evaluation, and
+            provenance, plus generative media and accessible systems on self-hosted Linux GPU infrastructure.
           </p>
+          <p className="mt-3 font-mono text-xs text-muted-foreground">Winston-Salem, NC · Remote first · Greensboro hybrid OK</p>
+          <dl className="mt-5 grid grid-cols-3 gap-2 text-center">
+            {[["~70%","token-cost cut"],["30.4M","parameter RL model"],["2016→","production software"]].map(([v,l]) => (
+              <div key={l} className="rounded-lg border border-border bg-card/60 px-2 py-3"><dt className="sr-only">{l}</dt><dd className="font-mono text-base font-semibold text-primary">{v}</dd><dd className="mt-1 text-[11px] leading-tight text-muted-foreground">{l}</dd></div>
+            ))}
+          </dl>
         </div>
 
         <div className="flex flex-col gap-2.5">
@@ -62,7 +68,7 @@ export function ProfilePanel() {
             className="group inline-flex items-center gap-2 rounded-lg border border-border bg-card/60 px-4 py-2.5 text-sm font-medium backdrop-blur transition-colors hover:border-primary/50 hover:bg-card"
           >
             <GithubIcon className="h-4 w-4" />
-            <span className="font-mono">OperationAzura</span>
+            <span className="font-mono">OperationAzura <span className="text-muted-foreground">· accessibility &amp; tools</span></span>
             <ArrowUpRight className="ml-auto h-3.5 w-3.5 text-muted-foreground transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
           </a>
 
@@ -73,11 +79,19 @@ export function ProfilePanel() {
             className="group inline-flex items-center gap-2 rounded-lg border border-border bg-card/60 px-4 py-2.5 text-sm font-medium backdrop-blur transition-colors hover:border-primary/50 hover:bg-card"
           >
             <GithubIcon className="h-4 w-4" />
-            <span className="font-mono">amazingfly</span>
+            <span className="font-mono">amazingfly <span className="text-muted-foreground">· AI &amp; media</span></span>
             <ArrowUpRight className="ml-auto h-3.5 w-3.5 text-muted-foreground transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
           </a>
         </div>
 
+        <section aria-label="Experience">
+          <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-primary">Experience</h2>
+          <ol className="mt-3 space-y-3 text-sm">
+            <li><p className="font-medium">Independent Software &amp; AI Automation Engineer</p><p className="font-mono text-xs text-muted-foreground">2019 — present · LLM pipelines, agents, generative media</p></li>
+            <li><p className="font-medium">Software Developer (R&amp;D), CommerceV3</p><p className="font-mono text-xs text-muted-foreground">2016 — 2019 · Python/Go microservices, PostgreSQL, AWS Lambda</p></li>
+            <li><p className="font-medium">Network Administrator &amp; Manager, Goin&apos; Postal</p><p className="font-mono text-xs text-muted-foreground">2006 — 2010 · networks &amp; operations</p></li>
+          </ol>
+        </section>
         <SkillsMatrix />
         <LabStatus />
 
