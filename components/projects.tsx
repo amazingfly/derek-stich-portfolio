@@ -1,4 +1,6 @@
-import { Play, ArrowRight, Braces, ImageIcon } from "lucide-react"
+"use client"
+import { useState } from "react"
+import { Play, ArrowRight, Braces, ImageIcon, ExternalLink } from "lucide-react"
 
 function Tag({ label }: { label: string }) {
   return (
@@ -24,6 +26,28 @@ function VideoPlaceholder({ label }: { label: string }) {
           <Play className="h-5 w-5 translate-x-0.5 fill-current" />
         </button>
         <span className="font-mono text-xs text-muted-foreground">{label}</span>
+      </div>
+    </div>
+  )
+}
+
+
+function LittleQueenEmbed() {
+  const [loaded, setLoaded] = useState(false)
+  return (
+    <div className="overflow-hidden rounded-lg border border-border bg-background/80">
+      {loaded ? (
+        <iframe title="Little Queen — Prism Hall, playable" src="https://amazingfly.github.io/little-queen-prism-hall/" className="aspect-[4/3] w-full sm:aspect-video" loading="lazy" allow="autoplay; fullscreen" />
+      ) : (
+        <button type="button" onClick={() => setLoaded(true)} className="group flex aspect-[4/3] w-full flex-col items-center justify-center gap-3 sm:aspect-video" aria-label="Play Little Queen Prism Hall here">
+          <span className="flex h-16 w-16 items-center justify-center rounded-full border border-border bg-secondary text-primary transition-transform group-hover:scale-110"><Play className="h-6 w-6 translate-x-0.5 fill-current" /></span>
+          <span className="font-mono text-sm">Play Little Queen — Prism Hall here</span>
+          <span className="text-xs text-muted-foreground">Loads the live game in this panel</span>
+        </button>
+      )}
+      <div className="flex items-center justify-between border-t border-border px-3 py-2">
+        <span className="font-mono text-xs text-muted-foreground">little-queen-prism-hall</span>
+        <a href="https://amazingfly.github.io/little-queen-prism-hall/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 font-mono text-xs text-primary hover:underline">Open full screen <ExternalLink className="h-3 w-3" /></a>
       </div>
     </div>
   )
@@ -104,8 +128,42 @@ export function Projects() {
         </p>
       </div>
 
+
       <ProjectCard
-        index="Project 01"
+        index="Project 01 — Play it"
+        title="Little Queen — Prism Hall"
+        description="A playable generative-media game produced across multiple AI pipelines — SDXL/FLUX images, LTX-Video, Stable Audio 3, Piper narration, and Qwen/Gemma model review, assembled under human curation with quality gates."
+        highlights={[
+          "Playable right here — click the panel, no install.",
+          "Multiple AI pipelines coordinated into one shipped, public artifact.",
+          "Model review stages plus human-curated assembly, not one-shot generation.",
+        ]}
+        tags={["Generative Media", "SDXL / FLUX", "LTX-Video", "Stable Audio 3", "Piper TTS"]}
+      >
+        <LittleQueenEmbed />
+        <ArchitectureDiagram steps={["Story", "Images", "Video", "Audio", "Narration", "Review", "Game"]} />
+      </ProjectCard>
+
+      <ProjectCard
+        index="Project 02 — Reinforcement Learning"
+        title="Rainbow Hellfire — Training an AI to Play Diablo"
+        description="A DevilutionX Hellfire fork where a 30.4M-parameter policy/value network learns to play the game itself, trained with custom Vulkan code on consumer hardware."
+        highlights={[
+          "Behavioral cloning from a 1,000-seed scripted-teacher corpus, then advantage-weighted regression and clipped PPO.",
+          "Custom Vulkan dense forward/backward and Adam updates — no PyTorch in the main training loop.",
+          "32 parallel headless game workers; held-out-seed and paired evaluation against the scripted anchor.",
+        ]}
+        tags={["Reinforcement Learning", "PPO", "Vulkan", "C++", "Python", "30M Parameters"]}
+      >
+        <div className="overflow-hidden rounded-lg border border-border bg-background/80">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/derek-stich-portfolio/rainbow-hellfire.svg" alt="Diagram: 32 headless game workers feed a 30.4M-parameter policy/value network, trained with PPO and custom Vulkan code, in a reward loop" className="w-full" loading="lazy" />
+        </div>
+        <ArchitectureDiagram steps={["Game State", "Encoder", "Policy / Value Net", "Actions", "Reward", "PPO Update"]} />
+      </ProjectCard>
+
+      <ProjectCard
+        index="Project 03"
         title="AI Job Scanner & Local Ranking Engine"
         description="A multi-stage pipeline that scrapes listings, filters them through Python heuristics, and ranks top matches using local Qwen 3.5 4B inference — no third-party LLM calls."
         highlights={[
@@ -141,7 +199,7 @@ export function Projects() {
       </ProjectCard>
 
       <ProjectCard
-        index="Project 02"
+        index="Project 04"
         title="Generative Media & Synthetic Audio/Video Pipelines"
         description="End-to-end automated media generation that coordinates AI voice synthesis, image generation models, and video rendering stacks into a single reproducible pipeline."
         highlights={[
@@ -156,7 +214,7 @@ export function Projects() {
       </ProjectCard>
 
       <ProjectCard
-        index="Project 03"
+        index="Project 05"
         title="Real-Time CCTV Object & Facial Recognition"
         description="A computer-vision security suite performing real-time OCR, PTZ zoom control, and object tracking on GPU hardware across a self-hosted Linux fleet."
         highlights={[
@@ -177,7 +235,7 @@ export function Projects() {
       </ProjectCard>
 
       <ProjectCard
-        index="Project 04"
+        index="Project 06"
         title="Smart Microcontroller & IoT Automation"
         description="Custom MicroPython firmware on ESP32 microcontrollers communicating with Go-based TCP client/server infrastructure for low-latency home and lab automation."
         highlights={[

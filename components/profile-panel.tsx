@@ -43,6 +43,10 @@ export function ProfilePanel() {
             derekstich@gmail.com
           </a>
 
+          <a href="https://www.linkedin.com/in/derek-stich/" target="_blank" rel="noopener noreferrer" className="group inline-flex items-center gap-2 rounded-lg border border-border bg-card/60 px-4 py-2.5 text-sm font-medium backdrop-blur transition-colors hover:border-primary/50 hover:bg-card">
+            <span className="font-mono">LinkedIn — derek-stich</span>
+            <ArrowUpRight className="ml-auto h-3.5 w-3.5 text-muted-foreground" />
+          </a>
           <a
             href="https://github.com/OperationAzura"
             target="_blank"
