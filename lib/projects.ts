@@ -39,7 +39,6 @@ export const FEATURED: Project[] = [
     media: "hellfire",
   },
   {
-  {
     index: "03 — Shipped, Real Users",
     title: "Gourdon & Santa — Talking AI Props",
     description: "A conversational prop that listens, thinks with a local LLM, and talks back out loud in character — Gourdon the Halloween pumpkin, and a Santa Claus mode for Christmas. Used with real audiences at a birthday party and Halloween.",
@@ -49,6 +48,7 @@ export const FEATURED: Project[] = [
     org: "amazingfly",
     media: "gourdon",
   },
+  {
     index: "04",
     title: "Generative Media Pipeline",
     description:
