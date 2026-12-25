@@ -1,4 +1,6 @@
-import { ArrowRight, ArrowUpRight } from "lucide-react"
+"use client"
+import { useState } from "react"
+import { ArrowRight, ArrowUpRight, Play, ExternalLink } from "lucide-react"
 import type { ReactNode } from "react"
 import { AutoplayVideo } from "@/components/autoplay-video"
 import { GithubIcon } from "@/components/github-icon"
@@ -6,6 +8,28 @@ import { VideoCarousel } from "@/components/video-carousel"
 import { FEATURED, STACK, type Project } from "@/lib/projects"
 import { STORYBOOK_VIDEO } from "@/lib/videos"
 import { cn } from "@/lib/utils"
+
+
+function LittleQueenEmbed() {
+  const [loaded, setLoaded] = useState(false)
+  return (
+    <div className="overflow-hidden rounded-lg border border-border bg-background/80">
+      {loaded ? (
+        <iframe title="Little Queen — Prism Hall, playable" src="https://amazingfly.github.io/little-queen-prism-hall/" className="aspect-[4/3] w-full sm:aspect-video" loading="lazy" allow="autoplay; fullscreen" />
+      ) : (
+        <button type="button" onClick={() => setLoaded(true)} className="group flex aspect-[4/3] w-full flex-col items-center justify-center gap-3 sm:aspect-video" aria-label="Play Little Queen Prism Hall here">
+          <span className="flex h-16 w-16 items-center justify-center rounded-full border border-border bg-secondary text-primary transition-transform group-hover:scale-110"><Play className="h-6 w-6 translate-x-0.5 fill-current" /></span>
+          <span className="font-mono text-sm">Play Little Queen — Prism Hall here</span>
+          <span className="text-xs text-muted-foreground">Loads the live game in this panel</span>
+        </button>
+      )}
+      <div className="flex items-center justify-between border-t border-border px-3 py-2">
+        <span className="font-mono text-xs text-muted-foreground">little-queen-prism-hall</span>
+        <a href="https://amazingfly.github.io/little-queen-prism-hall/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 font-mono text-xs text-primary hover:underline">Open full screen <ExternalLink className="h-3 w-3" /></a>
+      </div>
+    </div>
+  )
+}
 
 function Tag({ label }: { label: string }) {
   return (
@@ -78,6 +102,8 @@ function ProjectCard({ project }: { project: Project }) {
       </ul>
 
       <div className="mt-6 flex flex-col gap-5">
+        {project.media === "little-queen" ? <LittleQueenEmbed /> : null}
+        {project.media === "hellfire" ? (<div className="overflow-hidden rounded-lg border border-border bg-background/80">{/* eslint-disable-next-line @next/next/no-img-element */}<img src="/derek-stich-portfolio/rainbow-hellfire.svg" alt="Diagram: 32 headless game workers feed a 30.4M-parameter policy/value network, trained with PPO and custom Vulkan code, in a reward loop" className="w-full" loading="lazy" /></div>) : null}
         {project.media === "music-carousel" ? <VideoCarousel /> : null}
         {project.media === "storybook" ? (
           <div className="rounded-xl border border-border bg-background/80 p-3 sm:p-4">

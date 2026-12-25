@@ -12,13 +12,34 @@ export type Project = {
   architecture?: string[]
   href?: string
   org: "amazingfly" | "OperationAzura"
-  media: "music-carousel" | "storybook" | "none"
+  media: "music-carousel" | "storybook" | "little-queen" | "hellfire" | "none"
   extraLinks?: ProjectLink[]
 }
 
 export const FEATURED: Project[] = [
   {
-    index: "01",
+    index: "01 — Play it",
+    title: "Little Queen — Prism Hall",
+    description: "A playable generative-media game produced across multiple AI pipelines — SDXL/FLUX images, LTX-Video, Stable Audio 3, Piper narration, and Qwen/Gemma model review, assembled under human curation with quality gates.",
+    highlights: ["Playable right here — click the panel, no install.", "Multiple AI pipelines coordinated into one shipped, public artifact.", "Model review stages plus human-curated assembly, not one-shot generation."],
+    tags: ["Generative Media", "SDXL / FLUX", "LTX-Video", "Stable Audio 3", "Piper TTS"],
+    architecture: ["Story", "Images", "Video", "Audio", "Narration", "Review", "Game"],
+    href: "https://amazingfly.github.io/little-queen-prism-hall/",
+    org: "amazingfly",
+    media: "little-queen",
+  },
+  {
+    index: "02 — Reinforcement Learning",
+    title: "Rainbow Hellfire — Training an AI to Play Diablo",
+    description: "A DevilutionX Hellfire fork where a 30.4M-parameter policy/value network learns to play the game itself, trained with custom Vulkan code on consumer hardware.",
+    highlights: ["Behavioral cloning from a 1,000-seed scripted-teacher corpus, then advantage-weighted regression and clipped PPO.", "Custom Vulkan dense forward/backward and Adam updates — no PyTorch in the main training loop.", "32 parallel headless game workers; held-out-seed and paired evaluation against the scripted anchor."],
+    tags: ["Reinforcement Learning", "PPO", "Vulkan", "C++", "Python", "30M Parameters"],
+    architecture: ["Game State", "Encoder", "Policy / Value Net", "Actions", "Reward", "PPO Update"],
+    org: "amazingfly",
+    media: "hellfire",
+  },
+  {
+    index: "03",
     title: "Generative Media Pipeline",
     description:
       "A resumable coordinator that runs Stable Audio 3, image generation, LTX music videos, and publishing as checked-off stages — with hashed outputs, environment provenance, and quality-ranked shorts.",
@@ -39,7 +60,7 @@ export const FEATURED: Project[] = [
     ],
   },
   {
-    index: "02",
+    index: "04",
     title: "Storybook Pipeline",
     description:
       "Turns structured stories into illustrated, reviewed, narrated videos — compilation, scene contracts, Qwen/Gemma review, Piper narration, and final assembly on top of the shared image backends.",
@@ -55,7 +76,7 @@ export const FEATURED: Project[] = [
     media: "storybook",
   },
   {
-    index: "03",
+    index: "05",
     title: "clScan",
     description:
       "A local job-search workbench that collects Craigslist listings, triages them with rules plus a local LLM, and turns the result into a shortlist you can read, listen to, and sort yourself.",
@@ -71,7 +92,7 @@ export const FEATURED: Project[] = [
     media: "none",
   },
   {
-    index: "04",
+    index: "06",
     title: "Darklands Accessibility",
     description:
       "An open-source toolkit for the 1992 DOS RPG Darklands: native emulator access, OCR-driven speech, and assisted world-map and quest navigation — without shipping the proprietary game.",
