@@ -34,7 +34,7 @@ export function ProfilePanel() {
           </p>
           <p className="mt-3 font-mono text-xs text-muted-foreground">Winston-Salem, NC · Remote first · Greensboro hybrid OK</p>
           <dl className="mt-5 grid grid-cols-3 gap-2 text-center">
-            {[["~70%","token-cost cut"],["30.4M","parameter RL model"],["2016→","production software"]].map(([v,l]) => (
+            {[["Playable","Little Queen, in-page"],["30.4M","parameter RL model"],["2016→","production software"]].map(([v,l]) => (
               <div key={l} className="rounded-lg border border-border bg-card/60 px-2 py-3"><dt className="sr-only">{l}</dt><dd className="font-mono text-base font-semibold text-primary">{v}</dd><dd className="mt-1 text-[11px] leading-tight text-muted-foreground">{l}</dd></div>
             ))}
           </dl>
@@ -84,13 +84,13 @@ export function ProfilePanel() {
           </a>
         </div>
 
-        <section aria-label="Experience">
-          <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-primary">Experience</h2>
-          <ol className="mt-3 space-y-3 text-sm">
-            <li><p className="font-medium">Independent Software &amp; AI Automation Engineer</p><p className="font-mono text-xs text-muted-foreground">2019 — present · LLM pipelines, agents, generative media</p></li>
-            <li><p className="font-medium">Software Developer (R&amp;D), CommerceV3</p><p className="font-mono text-xs text-muted-foreground">2016 — 2019 · Python/Go microservices, PostgreSQL, AWS Lambda</p></li>
-            <li><p className="font-medium">Network Administrator &amp; Manager, Goin&apos; Postal</p><p className="font-mono text-xs text-muted-foreground">2006 — 2010 · networks &amp; operations</p></li>
-          </ol>
+        <section aria-label="Why hire me">
+          <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-primary">Why hire me</h2>
+          <div className="mt-3 space-y-3 text-sm leading-relaxed text-muted-foreground">
+            <p>I did not come to AI from a course. I came from building software, then spent the AI era building with it every day — local models, agents, voice, video, and games — and shipping the results where people can actually click, play, and talk to them.</p>
+            <p>That means I am fast in the way that matters now: I prototype with AI, evaluate what it produces instead of trusting it, and turn the good parts into systems with structure, checkpoints, and proof. If a model can do it, I will find the pipeline. If it cannot do it reliably, I will build the guardrails that make it useful anyway.</p>
+            <p>Hire me if you want someone who treats AI as a building material, not a demo — and who has the public work on this page to show for it.</p>
+          </div>
         </section>
         <SkillsMatrix />
         <LabStatus />
